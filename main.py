@@ -6,12 +6,12 @@ line was picked from a 20-candidate pool across six premise clusters
 (self-admission with countable artifact, institutional misread, named
 second actor, body-as-evidence, workplace-tool betrayal, negotiation);
 five finalists are committed as successive revisions, champion last.
-This revision: 3 of 5, badge says former employee.
+This revision: 4 of 5, fake cough, 14 tissues.
 """
 
 import os
 
-LINE = "My badge stopped working, security logged me as 'former employee,' and HR needs 24 hours to resurrect me in the system."
+LINE = "I faked a cough on the 8 a.m. call, my throat took it seriously, and by 9 I had a real one plus 14 tissues of evidence."
 
 
 def main() -> None:
