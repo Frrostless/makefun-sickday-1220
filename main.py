@@ -6,12 +6,12 @@ line was picked from a 20-candidate pool across six premise clusters
 (self-admission with countable artifact, institutional misread, named
 second actor, body-as-evidence, workplace-tool betrayal, negotiation);
 five finalists are committed as successive revisions, champion last.
-This revision: 4 of 5, fake cough, 14 tissues.
+This revision: 5 of 5, champion, six retakes.
 """
 
 import os
 
-LINE = "I faked a cough on the 8 a.m. call, my throat took it seriously, and by 9 I had a real one plus 14 tissues of evidence."
+LINE = "I tested positive for being fine, so I retook it 6 times until the line agreed with me, and I've already told the group chat I'm contagious."
 
 
 def main() -> None:
