@@ -6,12 +6,12 @@ line was picked from a 20-candidate pool across six premise clusters
 (self-admission with countable artifact, institutional misread, named
 second actor, body-as-evidence, workplace-tool betrayal, negotiation);
 five finalists are committed as successive revisions, champion last.
-This revision: 1 of 5, wellness-app badge.
+This revision: 2 of 5, Rosa's recovery timeline.
 """
 
 import os
 
-LINE = "The wellness app gave me a perfect sleep score, a readiness of 12, and a badge that says 'rest,' so I'm obeying the badge."
+LINE = "My neighbor Rosa heard me cough once, left soup, a thermometer, and a note saying 'day 2,' and now there's a whole recovery timeline."
 
 
 def main() -> None:
